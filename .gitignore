@@ -1,0 +1,27 @@
+# Claude
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Secrets — never commit real credentials
+# config.yaml contains passwords; add to .gitignore if needed:
+# config.yaml
+
+# Logs
+*.log
+/tmp/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

@@ -1,0 +1,28 @@
+# WiFi Auto-Login Configuration
+# Add one entry per captive portal network.
+
+portals:
+  - ssid: "MyCorpWiFi"
+    # URL used to detect captive portal (expects HTTP 200 or 204)
+    probe_url: "http://captive.apple.com/hotspot-detect.html"
+    # The login page URL (from portal redirect, or set manually)
+    portal_url: "http://192.168.1.1/login"
+    fields:
+      # CSS selector OR input name/id attribute
+      username: "input[name='username']"
+      password: "input[name='password']"
+    credentials:
+      username: "your_username"
+      password: "your_password"
+    # Optional: CSS selector for submit button. Auto-detected if omitted.
+    # submit: "button[type='submit']"
+    # Optional: string expected in response body on success
+    # success_string: "Welcome"
+
+  # Example: simple click-through portal (no credentials)
+  # - ssid: "HotelGuest"
+  #   probe_url: "http://captive.apple.com/hotspot-detect.html"
+  #   portal_url: "http://10.0.0.1/welcome"
+  #   fields: {}
+  #   credentials: {}
+  #   submit: "button[type='submit']"
